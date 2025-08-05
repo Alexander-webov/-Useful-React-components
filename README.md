@@ -10,7 +10,7 @@ Each component is designed with real-world usage in mind — clean, customizable
 
 ## 📺 Demo
 
-👉 [Live Demo]([https://your-demo-link.com](https://useful-react-components.vercel.app/))
+👉 [Live Demo](https://useful-react-components.vercel.app/)
 
 ---
 
