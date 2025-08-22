@@ -1,3 +1,4 @@
+import GetYourGeoPosition from "./components/GetYourGeoPosition/GetYourGeoPosition";
 import StartRating from "./components/StarRating/StarRating";
 
 function App() {
@@ -8,6 +9,8 @@ function App() {
       </h1>
       <h2>Demo component: StartRating</h2>
       <StartRating />
+
+      <GetYourGeoPosition />
     </>
   );
 }
